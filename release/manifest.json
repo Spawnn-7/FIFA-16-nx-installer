@@ -33,29 +33,29 @@
    "path": "renut.toml",
    "source": "renut.toml.gz",
    "gzip": true,
-   "sha256": "b657846e918efee04ecf7b4a34433bd5f3c9c0836c73dc4fcb3b0a836a4498f4",
-   "unpacked_sha256": "cee3261be34589181364d1590369bf3e9179bcf2ef0a93f82cc1c35afccab30f"
+   "sha256": "8622f21ead172b08891b75b0a49e526d209bd39b271ea36ef114f481134a70ec",
+   "unpacked_sha256": "6cbd0d5451940a000e53d284015cfff394e066fadfc395438829fee10a71080a"
   },
   {
    "path": "katamari.toml",
    "source": "katamari.toml.gz",
    "gzip": true,
-   "sha256": "b657846e918efee04ecf7b4a34433bd5f3c9c0836c73dc4fcb3b0a836a4498f4",
-   "unpacked_sha256": "cee3261be34589181364d1590369bf3e9179bcf2ef0a93f82cc1c35afccab30f"
+   "sha256": "8622f21ead172b08891b75b0a49e526d209bd39b271ea36ef114f481134a70ec",
+   "unpacked_sha256": "6cbd0d5451940a000e53d284015cfff394e066fadfc395438829fee10a71080a"
   },
   {
    "path": "renut_play.toml",
    "source": "renut_play.toml.gz",
    "gzip": true,
-   "sha256": "b782e445aec44948110429009301ad369cdf45ee2d8b92995184fdd864f1a0f1",
-   "unpacked_sha256": "be9faa6c5bff12a0189a438615198c84f2bca9c6a4776a283dd7a69e73d59146"
+   "sha256": "b4ea492e8eb0516988f4fc2d196d7a5c543914181fb6602a86288425d45b1ea6",
+   "unpacked_sha256": "f48afcfcd8f9086e1e497f47d1352e5c40c8e6064b8e3083729802648bba4466"
   },
   {
    "path": "renut_ab.toml",
    "source": "renut_ab.toml.gz",
    "gzip": true,
-   "sha256": "106616de39bad69c1192dfedd7ba9d248a90c3214b5c1812c8cecd6ce462b9a3",
-   "unpacked_sha256": "dd07a526ec3fb42d1f59092cbe6b210860c69d8d9fa5e6c9d46cbc70ff782002"
+   "sha256": "694cf1a8b3c10177601871cd282ad83da3a7ac4e52aed68e605c0d0dea416edb",
+   "unpacked_sha256": "fa8573119ad2eaefb5485cbcf82ed5f8631eda98f98dc0dabc8a4b5bbfd2df74"
   },
   {
    "path": "fifa16_icon.jpg",
