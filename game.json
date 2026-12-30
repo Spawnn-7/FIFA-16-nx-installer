@@ -1,0 +1,14 @@
+{
+  "title": "FIFA 16",
+  "package": "fifa16-nx",
+  "nro": "fifa16-nx.nro",
+  "skip": [
+    "\\$SystemUpdate/.*",
+    "\\$TitleUpdate/.*",
+    "achievements/.*",
+    "AvatarAssetPack",
+    "nxeart"
+  ],
+  "update": "update",
+  "saves": "renut/B13EBABEBABEBABE/454109EE/00000001"
+}

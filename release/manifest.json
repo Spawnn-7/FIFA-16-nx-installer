@@ -1,0 +1,166 @@
+{
+ "version": "0.2.0",
+ "files": [
+  {
+   "path": "fifa16-nx.nro",
+   "source": "fifa16-nx.nro.gz",
+   "gzip": true,
+   "sha256": "1dffd782c8245b6c278b3725d20806bf3bed53eb7c4c08c29be074b36afb6cc3",
+   "unpacked_sha256": "7f2d72362f52589032ffdacdfca1495bd5f49178a7d63e786c8088f86b6c6881"
+  },
+  {
+   "path": "deko3d_glsl.bin",
+   "source": "deko3d_glsl.bin.gz",
+   "gzip": true,
+   "sha256": "f5a38d478e0b41318e1e30e528bca13c115e6e57a4cc72565949c04a2f994f9d",
+   "unpacked_sha256": "09d58bfdb2b504532e8e6f79c1a835f9786bf8635984df54c69b59156dbe10ab"
+  },
+  {
+   "path": "deko3d_shaders.bin",
+   "source": "deko3d_shaders.bin.gz",
+   "gzip": true,
+   "sha256": "1147a2653313013b60059d030b02cef7f49df349713393ef91c2de611f4349c1",
+   "unpacked_sha256": "7f377f759b57839e476eddcf8ac3a14ffa49e2938cb19f1591e259332642f357"
+  },
+  {
+   "path": "pipeline_list.bin",
+   "source": "pipeline_list.bin.gz",
+   "gzip": true,
+   "sha256": "01189db4a6612e90ac4a1ffeb2eb05c5d4f13fa10ee74e27a2be6d025aab1447",
+   "unpacked_sha256": "5005a60bbbbd1b31939810fc5ab625105ce4f49e36e09c921fa2a57fed55ba22"
+  },
+  {
+   "path": "renut.toml",
+   "source": "renut.toml.gz",
+   "gzip": true,
+   "sha256": "90bed4bb571f9e73a8a2c360f9bd6c470a5256269e8e2641b9b890b26d13953f",
+   "unpacked_sha256": "e6b9b83c7f3ec86e32a8a735889d6fa71c17af33ce4365128401642a9efa92ad"
+  },
+  {
+   "path": "katamari.toml",
+   "source": "katamari.toml.gz",
+   "gzip": true,
+   "sha256": "90bed4bb571f9e73a8a2c360f9bd6c470a5256269e8e2641b9b890b26d13953f",
+   "unpacked_sha256": "e6b9b83c7f3ec86e32a8a735889d6fa71c17af33ce4365128401642a9efa92ad"
+  },
+  {
+   "path": "renut_play.toml",
+   "source": "renut_play.toml.gz",
+   "gzip": true,
+   "sha256": "2e7c146db7f843eec0e5f32ee3a20ab7deb428ef711ceb53c3b1bdc479dd6766",
+   "unpacked_sha256": "0a921ae4b8439bdd058fe9ebd31702bd961f06057f5bfb332ab6b21d65db0890"
+  },
+  {
+   "path": "renut_ab.toml",
+   "source": "renut_ab.toml.gz",
+   "gzip": true,
+   "sha256": "6fc8c5683f5441aadc6c5f45fa501338a0d4e03f0ba2bff5360d23c351139f74",
+   "unpacked_sha256": "82bc18671aa7d28c7ab456018442a01e15b0b58ed0bc4fa410099b6a69007583"
+  },
+  {
+   "path": "fifa16_icon.jpg",
+   "source": "fifa16_icon.jpg.gz",
+   "gzip": true,
+   "sha256": "b318e5f3e60698d09d32493074ff1f35db90e5cd1ac48152fff79190a7a27519",
+   "unpacked_sha256": "cd31792423bacd3a1d6f01f04b1db82b10afa70872a2e79064b69653073a48c0"
+  },
+  {
+   "path": "LICENSES.txt",
+   "source": "LICENSES.txt",
+   "sha256": "2d60f58a926bff8bc907a0b2dc27bb00f4b0b50171054959bb488a5467daa537"
+  }
+ ],
+ "discs": [
+  {
+   "edition": "USA (En, Fr, Es)",
+   "media_id": "34ABB71D",
+   "xex_sha256": "be7a0abfd8d35e15b77dcd02deead437fe16631f17e75675464bb8901d18d72a",
+   "game_files": {
+    "cards0.bh": 54256,
+    "cards0.big": 44558090,
+    "CardsDLLzf.xex.dll": 3317760,
+    "data/ant.cbac": 32364090,
+    "data/common.cbac": 221138,
+    "data/launcher/defaultfont.ttf": 6608540,
+    "data/launcher/DefaultScene.xur": 239,
+    "data/launcher/defaultscene_skin.xur": 58736,
+    "data/launcher/MemcardScene.xur": 572,
+    "data/launcher/NetworkScene.xur": 558,
+    "data/launcher/ProlongedLoadingScene.xur": 566,
+    "data/legends/legends.bh": 1456,
+    "data/legends/legends.big": 525918,
+    "data/loc/locale.big": 9680160,
+    "data/movies/bootflowintro_MARKER.vp6": 13252856,
+    "data/movies/bootflowintro_MARKER_fr.vp6": 13261816,
+    "data/movies/bootflowoutro.vp6": 666284,
+    "data/ui/imgAssets/heads/2dheads0.bh": 20976,
+    "data/ui/imgAssets/heads/2dheads0.big": 6934825,
+    "data/ui/imgAssets/heads/2dheads1.bh": 61136,
+    "data/ui/imgAssets/heads/2dheads1.big": 20439396,
+    "data/ui/imgAssets/heads/2dheads2.bh": 37896,
+    "data/ui/imgAssets/heads/2dheads2.big": 12747644,
+    "data/ui/imgAssets/heads/2dheads3.bh": 274596,
+    "data/ui/imgAssets/heads/2dheads3.big": 91605002,
+    "data/ui/imgAssets/heads_patch/2dheads_patch.bh": 2516,
+    "data/ui/imgAssets/heads_patch/2dheads_patch.big": 830296,
+    "data/ui/imgAssets/playerHeads/2dheads.bh": 20176,
+    "data/ui/imgAssets/playerHeads/2dheads.big": 4750709,
+    "data0.bh": 3376,
+    "data0.big": 4062280,
+    "data1.bh": 363116,
+    "data1.big": 300313458,
+    "data2.bh": 5176,
+    "data2.big": 845792484,
+    "data3.bh": 506936,
+    "data3.big": 1992115118,
+    "data4.bh": 1676,
+    "data4.big": 996176,
+    "data5.bh": 136,
+    "data5.big": 66913312,
+    "data6.bh": 936,
+    "data6.big": 1587409264,
+    "data7.bh": 24616,
+    "data7.big": 168016256,
+    "datax.bh": 1476,
+    "datax.big": 917168,
+    "default.xex": 31838208,
+    "dlc/dlc_FootballCompEng/dlc/FootballCompEng/FootballCompEngzf.xex.dll": 1445888,
+    "dlc/dlc_powdll/dlc/powdll/powdllzf.xex.dll": 1576960,
+    "eng_us.bh": 216,
+    "eng_us.big": 816144192,
+    "fre_fr.bh": 176,
+    "fre_fr.big": 559606896,
+    "nuisp1031": 901120,
+    "nuisp1033": 1019904,
+    "nuisp1036": 1490944,
+    "nuisp1040": 1339392,
+    "nuisp1041": 1318912,
+    "nuisp1046": 880640,
+    "nuisp2055": 901120,
+    "nuisp2057": 1482752,
+    "nuisp2058": 1134592,
+    "nuisp3079": 901120,
+    "nuisp3081": 1519616,
+    "nuisp3082": 1216512,
+    "nuisp3084": 1536000,
+    "nuisp4108": 1490944,
+    "spa_mx.bh": 196,
+    "spa_mx.big": 502759536
+   },
+   "update": {
+    "xexp_sha256": "c90407f53d835c2639770d7390987dfeb4c63d9489b4e694384354433273a4b1",
+    "files": {
+     "CardsDLLzf.xex.dllp": 321536,
+     "patch.bh": 7536,
+     "patch.big": 38381016,
+     "patch_fonts.bh": 76,
+     "patch_fonts.big": 837776,
+     "data/ui/imgAssets/heads_patch/2dheads_patch.bh": 24576,
+     "data/ui/imgAssets/heads_patch/2dheads_patch.big": 7875368,
+     "dlc/dlc_FootballCompEng/dlc/FootballCompEng/FootballCompEngzf.xex.dllp": 141312,
+     "dlc/dlc_powdll/dlc/powdll/powdllzf.xex.dllp": 182272
+    }
+   }
+  }
+ ]
+}
