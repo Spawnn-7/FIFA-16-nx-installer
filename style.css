@@ -166,6 +166,7 @@ section {
 }
 h2 { font-size: 1.18em; font-weight: 800; margin: 0 0 10px; color: #fff; }
 h3 { font-size: 1.02em; font-weight: 800; margin: 0 0 6px; color: var(--cyan); }
+h3 small, h3 span { margin-left: 8px; font-size: .78em; font-weight: 700; color: var(--muted); }
 .hint { margin: 0 0 8px; color: var(--muted); }
 .reqs, ol.steps { margin: 6px 0 0; padding-left: 1.35em; }
 .reqs li, ol.steps li { margin: .42em 0; }
